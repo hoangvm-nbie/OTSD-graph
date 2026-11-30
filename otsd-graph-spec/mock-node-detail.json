@@ -1,0 +1,160 @@
+{
+  "10.30.20.35": {
+    "nodeId": "10.30.20.35",
+    "ip": "10.30.20.35",
+    "hasAgent": true,
+    "agent": {
+      "id": "044",
+      "name": "otsa-sa01",
+      "status": "active",
+      "os": "FreeBSD 15.1",
+      "version": "Wazuh v4.14.9",
+      "group": "default",
+      "mac": "00:50:56:a1:20:35",
+      "interfaces": [
+        { "name": "vmx0", "mac": "00:50:56:a1:20:35", "state": "up", "ip": "10.30.20.35" },
+        { "name": "enc0", "mac": "00:00:00:00:00:00", "state": "down", "ip": null }
+      ]
+    },
+    "alerts": [
+      {
+        "timestamp": "2026-11-26T16:10:35+07:00",
+        "ruleId": "87702",
+        "description": "Multiple pfSense firewall blocks events from same source.",
+        "level": 10,
+        "severity": "medium",
+        "groups": ["pfsense", "multiple_blocks"],
+        "sourceProfile": "pf_sshd"
+      },
+      {
+        "timestamp": "2026-11-26T16:05:30+07:00",
+        "ruleId": "86601",
+        "description": "Suricata: Alert - OTSA-SEV-1 attempted-admin",
+        "level": 3,
+        "severity": "high",
+        "groups": ["ids", "suricata"],
+        "sourceProfile": "suricata"
+      },
+      {
+        "timestamp": "2026-11-25T20:02:51+07:00",
+        "ruleId": "5710",
+        "description": "sshd: Attempt to login using a non-existent user",
+        "level": 5,
+        "severity": "low",
+        "groups": ["syslog", "sshd", "authentication_failed", "invalid_login"],
+        "sourceProfile": "pf_sshd"
+      }
+    ],
+    "vulnScanStatus": "unsupported_os",
+    "vulnerabilities": [],
+    "packages": [
+      { "name": "wazuh-agent", "version": "4.14.9", "vendor": "Wazuh", "installedAt": "2026-11-20T08:15:00+07:00" },
+      { "name": "opnsense", "version": "26.7_14", "vendor": "OTSA", "installedAt": "2026-11-20T08:10:00+07:00" },
+      { "name": "py313-six", "version": "1.17.0", "vendor": "python@FreeBSD.org", "installedAt": "2026-10-13T16:48:13+07:00" },
+      { "name": "suricata", "version": "7.0.8", "vendor": "OISF", "installedAt": "2026-10-13T16:45:00+07:00" }
+    ]
+  },
+  "10.30.20.50": {
+    "nodeId": "10.30.20.50",
+    "ip": "10.30.20.50",
+    "hasAgent": true,
+    "agent": {
+      "id": "050",
+      "name": "hmi-ubuntu-01",
+      "status": "active",
+      "os": "Ubuntu 22.04.5 LTS",
+      "version": "Wazuh v4.14.9",
+      "group": "section-01",
+      "mac": "08:00:27:c5:f4:50",
+      "interfaces": [
+        { "name": "ens33", "mac": "08:00:27:c5:f4:50", "state": "up", "ip": "10.30.20.50" }
+      ]
+    },
+    "alerts": [
+      {
+        "timestamp": "2026-11-26T16:22:05+07:00",
+        "ruleId": "100210",
+        "description": "Modbus write request ngoài khung giờ vận hành",
+        "level": 12,
+        "severity": "high",
+        "groups": ["ids", "suricata", "ot_modbus"],
+        "sourceProfile": "suricata"
+      }
+    ],
+    "vulnScanStatus": "scanned",
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2024-6387",
+        "cvssScore": 8.1,
+        "severity": "high",
+        "packageName": "openssh-server",
+        "packageVersion": "1:8.9p1-3ubuntu0.6",
+        "detectedAt": "2026-11-25T10:12:00+07:00"
+      },
+      {
+        "cve": "CVE-2024-3094",
+        "cvssScore": 9.8,
+        "severity": "critical",
+        "packageName": "xz-utils",
+        "packageVersion": "5.2.5-2ubuntu1",
+        "detectedAt": "2026-11-25T10:12:00+07:00"
+      },
+      {
+        "cve": "CVE-2023-44487",
+        "cvssScore": 7.5,
+        "severity": "medium",
+        "packageName": "nginx",
+        "packageVersion": "1.18.0-6ubuntu14.4",
+        "detectedAt": "2026-11-25T10:12:00+07:00"
+      }
+    ],
+    "packages": [
+      { "name": "openssh-server", "version": "1:8.9p1-3ubuntu0.6", "vendor": "Ubuntu Developers", "installedAt": "2026-09-01T09:00:00+07:00" },
+      { "name": "nginx", "version": "1.18.0-6ubuntu14.4", "vendor": "Ubuntu Developers", "installedAt": "2026-09-01T09:05:00+07:00" },
+      { "name": "python3", "version": "3.10.6-1~22.04", "vendor": "Ubuntu Developers", "installedAt": "2026-09-01T08:50:00+07:00" }
+    ]
+  },
+  "10.30.20.25": {
+    "nodeId": "10.30.20.25",
+    "ip": "10.30.20.25",
+    "hasAgent": true,
+    "agent": {
+      "id": "000",
+      "name": "wazuh.manager",
+      "status": "active",
+      "os": "Amazon Linux",
+      "version": "Wazuh v4.14.9",
+      "group": null,
+      "mac": "00:50:56:a1:20:25",
+      "interfaces": [
+        { "name": "eth0", "mac": "00:50:56:a1:20:25", "state": "up", "ip": "10.30.20.25" }
+      ]
+    },
+    "alerts": [
+      {
+        "timestamp": "2026-11-26T15:58:44+07:00",
+        "ruleId": "502",
+        "description": "Wazuh server started.",
+        "level": 3,
+        "severity": "low",
+        "groups": ["ossec"],
+        "sourceProfile": "host"
+      }
+    ],
+    "vulnScanStatus": "scanned",
+    "vulnerabilities": [],
+    "packages": [
+      { "name": "wazuh-manager", "version": "4.14.9", "vendor": "Wazuh", "installedAt": "2026-10-21T10:00:00+07:00" }
+    ]
+  },
+  "192.168.56.56": {
+    "nodeId": "192.168.56.56",
+    "ip": "192.168.56.56",
+    "hasAgent": false,
+    "agent": null,
+    "alerts": [],
+    "vulnScanStatus": "no_agent",
+    "vulnerabilities": [],
+    "packages": []
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "otsd": {
+    "ip": "10.30.20.25",
+    "name": "OTSD-Dev-CI-Live"
+  },
+  "zones": [
+    {
+      "cidr": "10.30.20.0/24",
+      "name": "Mạng quản trị Lab OTSD-OTSA"
+    },
+    {
+      "cidr": "192.168.56.0/24",
+      "name": "Vùng OT Lab (mẫu - cập nhật sau khi chốt CIDR)",
+      "otsa": "otsa-sa01",
+      "otsaIp": "10.30.20.35"
+    }
+  ],
+  "otsaNodes": [
+    { "ip": "10.30.20.35", "name": "otsa-sa01", "group": "default" },
+    { "ip": "10.30.20.36", "name": "otsa-sa02", "group": "section-01" },
+    { "ip": "10.30.20.37", "name": "otsa-sa03", "group": "section-01" },
+    { "ip": "10.30.20.38", "name": "otsa-sa04", "group": "section-01" }
+  ],
+  "defaults": {
+    "timeRange": "24h",
+    "timeZone": "+07:00",
+    "topN": 50,
+    "groupingThreshold": 25,
+    "groupingTopN": 500,
+    "queryTimeoutSec": 10,
+    "agentCacheTtlSec": 300
+  },
+  "ports": {
+    "22": "ssh",
+    "53": "dns",
+    "67": "dhcp",
+    "68": "dhcp",
+    "80": "web",
+    "102": "s7",
+    "123": "ntp",
+    "137": "netbios",
+    "443": "web",
+    "445": "smb",
+    "502": "modbus",
+    "1514": "wazuh-agent",
+    "1515": "wazuh-enroll",
+    "3389": "rdp",
+    "5900": "vnc",
+    "8081": "http-alt"
+  },
+  "edgeSeverityRules": {
+    "repeatBlockThreshold": 20,
+    "otPorts": [502, 102],
+    "unsupportedVulnOsKeywords": ["freebsd", "openbsd", "netbsd", "bsd"]
+  },
+  "stateIndices": {
+    "alerts": "wazuh-alerts-4.x-*",
+    "vulnerabilities": "wazuh-states-vulnerabilities-wazuh.manager",
+    "packages": "wazuh-states-inventory-packages-wazuh.manager",
+    "interfaces": "wazuh-states-inventory-interfaces-wazuh.manager",
+    "networks": "wazuh-states-inventory-networks-wazuh.manager",
+    "deviceGroups": "otsd-device-groups"
+  },
+  "indices": {
+    "wazuh-archives-4.x-*": {
+      "label": "Lưu lượng tổng hợp (wazuh-archives-4.x-*)",
+      "timestamp": "timestamp",
+      "dstIpFallback": "agent.ip",
+      "username": "data.dstuser",
+      "agentName": "agent.name",
+      "agentId": "agent.id",
+      "profiles": [
+        {
+          "name": "pf_sshd",
+          "match": { "exists": "data.srcip" },
+          "srcIp": "data.srcip",
+          "dstIp": "data.dstip",
+          "dstPort": "data.dstport",
+          "protoField": "data.protocol",
+          "severityMode": "pf_action_or_level",
+          "levelField": "rule.level",
+          "actionField": "data.action",
+          "actionValues": {
+            "pass": "low",
+            "block": "medium"
+          },
+          "packetsField": null,
+          "bytesField": null
+        },
+        {
+          "name": "suricata",
+          "match": { "exists": "data.src_ip" },
+          "srcIp": "data.src_ip",
+          "dstIp": "data.dest_ip",
+          "dstPort": "data.dest_port",
+          "protoField": "data.proto",
+          "severityMode": "suricata_severity",
+          "severityField": "data.alert.severity",
+          "severityValues": {
+            "1": "high",
+            "2": "medium",
+            "3": "low",
+            "4": "low"
+          },
+          "packetsField": null,
+          "bytesField": null
+        }
+      ]
+    },
+    "wazuh-alerts-4.x-*": {
+      "label": "Cảnh báo bảo mật (wazuh-alerts-4.x-*)",
+      "timestamp": "timestamp",
+      "dstIpFallback": "agent.ip",
+      "username": "data.dstuser",
+      "agentName": "agent.name",
+      "agentId": "agent.id",
+      "profiles": [
+        {
+          "name": "pf_sshd",
+          "match": { "exists": "data.srcip" },
+          "srcIp": "data.srcip",
+          "dstIp": "data.dstip",
+          "dstPort": "data.dstport",
+          "protoField": "data.protocol",
+          "severityMode": "numeric_level",
+          "levelField": "rule.level",
+          "actionField": "data.action",
+          "actionValues": {
+            "pass": "low",
+            "block": "medium"
+          },
+          "packetsField": null,
+          "bytesField": null
+        },
+        {
+          "name": "suricata",
+          "match": { "exists": "data.src_ip" },
+          "srcIp": "data.src_ip",
+          "dstIp": "data.dest_ip",
+          "dstPort": "data.dest_port",
+          "protoField": "data.proto",
+          "severityMode": "suricata_severity",
+          "severityField": "data.alert.severity",
+          "severityValues": {
+            "1": "high",
+            "2": "medium",
+            "3": "low",
+            "4": "low"
+          },
+          "packetsField": null,
+          "bytesField": null
+        }
+      ]
+    }
+  }
+}

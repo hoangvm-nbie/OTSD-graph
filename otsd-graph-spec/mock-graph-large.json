@@ -1,0 +1,1997 @@
+{
+  "meta": {
+    "indices": [
+      "wazuh-archives-4.x-*"
+    ],
+    "centerId": "10.30.20.35",
+    "topN": 50,
+    "truncated": true,
+    "otherLogs": 148,
+    "shownPairs": 31,
+    "totalPairs": 64,
+    "queryTimeMs": 284
+  },
+  "nodes": [
+    {
+      "id": "10.30.20.35",
+      "label": "otsa-sa01",
+      "kind": "otsa",
+      "ip": "10.30.20.35",
+      "tier": 0,
+      "otsa": "otsa-sa01",
+      "zone": "Mạng quản trị Lab OTSD-OTSA",
+      "parent": null,
+      "expandable": false,
+      "agentId": "044",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "unsupported_os",
+      "os": "FreeBSD 15.1",
+      "mac": "00:50:56:a1:20:35",
+      "group": "default",
+      "logsOut": 345,
+      "logsIn": 339,
+      "maxLevel": 10,
+      "severity": "high",
+      "lastSeen": "2026-11-26T16:28:40+07:00",
+      "inactive": false
+    },
+    {
+      "id": "10.20.1.11",
+      "label": "workstation-11",
+      "kind": "host",
+      "ip": "10.20.1.11",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": "100",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "scanned",
+      "os": "Ubuntu 22.04",
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 26,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "10.20.1.12",
+      "label": "workstation-12",
+      "kind": "host",
+      "ip": "10.20.1.12",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": "101",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "scanned",
+      "os": "Ubuntu 22.04",
+      "mac": null,
+      "group": null,
+      "logsOut": 27,
+      "logsIn": 0,
+      "maxLevel": 12,
+      "severity": "high",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "10.20.1.13",
+      "label": "workstation-13",
+      "kind": "host",
+      "ip": "10.20.1.13",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": "102",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "scanned",
+      "os": "Ubuntu 22.04",
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 28,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "10.20.1.14",
+      "label": "workstation-14",
+      "kind": "host",
+      "ip": "10.20.1.14",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": "103",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "scanned",
+      "os": "Ubuntu 22.04",
+      "mac": null,
+      "group": null,
+      "logsOut": 29,
+      "logsIn": 0,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "10.20.1.15",
+      "label": "workstation-15",
+      "kind": "host",
+      "ip": "10.20.1.15",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": "104",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "scanned",
+      "os": "Ubuntu 22.04",
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 30,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": true
+    },
+    {
+      "id": "10.20.1.16",
+      "label": "workstation-16",
+      "kind": "host",
+      "ip": "10.20.1.16",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": "105",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "scanned",
+      "os": "Ubuntu 22.04",
+      "mac": null,
+      "group": null,
+      "logsOut": 31,
+      "logsIn": 0,
+      "maxLevel": 12,
+      "severity": "high",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "10.20.1.17",
+      "label": "workstation-17",
+      "kind": "host",
+      "ip": "10.20.1.17",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": "106",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "scanned",
+      "os": "Ubuntu 22.04",
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 32,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "10.20.1.18",
+      "label": "workstation-18",
+      "kind": "host",
+      "ip": "10.20.1.18",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": "107",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "scanned",
+      "os": "Ubuntu 22.04",
+      "mac": null,
+      "group": null,
+      "logsOut": 33,
+      "logsIn": 0,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "10.20.1.19",
+      "label": "workstation-19",
+      "kind": "host",
+      "ip": "10.20.1.19",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": "108",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "scanned",
+      "os": "Ubuntu 22.04",
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 34,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "10.20.1.20",
+      "label": "workstation-20",
+      "kind": "host",
+      "ip": "10.20.1.20",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": "109",
+      "hasAgent": true,
+      "agentStatus": "active",
+      "vulnScanStatus": "scanned",
+      "os": "Ubuntu 22.04",
+      "mac": null,
+      "group": null,
+      "logsOut": 35,
+      "logsIn": 0,
+      "maxLevel": 12,
+      "severity": "high",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "172.16.5.101",
+      "label": "plc-101",
+      "kind": "host",
+      "ip": "172.16.5.101",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 21,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "172.16.5.102",
+      "label": "plc-102",
+      "kind": "host",
+      "ip": "172.16.5.102",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 22,
+      "logsIn": 0,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "172.16.5.103",
+      "label": "plc-103",
+      "kind": "host",
+      "ip": "172.16.5.103",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 23,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "172.16.5.104",
+      "label": "plc-104",
+      "kind": "host",
+      "ip": "172.16.5.104",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 24,
+      "logsIn": 0,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "172.16.5.105",
+      "label": "plc-105",
+      "kind": "host",
+      "ip": "172.16.5.105",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 25,
+      "maxLevel": 10,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "172.16.5.106",
+      "label": "plc-106",
+      "kind": "host",
+      "ip": "172.16.5.106",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 26,
+      "logsIn": 0,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "172.16.5.107",
+      "label": "plc-107",
+      "kind": "host",
+      "ip": "172.16.5.107",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 27,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "172.16.5.108",
+      "label": "plc-108",
+      "kind": "host",
+      "ip": "172.16.5.108",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 28,
+      "logsIn": 0,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "172.16.5.109",
+      "label": "plc-109",
+      "kind": "host",
+      "ip": "172.16.5.109",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 29,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "172.16.5.110",
+      "label": "plc-110",
+      "kind": "host",
+      "ip": "172.16.5.110",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 20,
+      "logsIn": 0,
+      "maxLevel": 10,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "192.168.56.51",
+      "label": "ot-dev-51",
+      "kind": "host",
+      "ip": "192.168.56.51",
+      "tier": 2,
+      "otsa": "otsa-sa01",
+      "zone": "Vùng OT Lab",
+      "parent": "zone:Vùng OT Lab",
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 12,
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "192.168.56.52",
+      "label": "ot-dev-52",
+      "kind": "host",
+      "ip": "192.168.56.52",
+      "tier": 2,
+      "otsa": "otsa-sa01",
+      "zone": "Vùng OT Lab",
+      "parent": "zone:Vùng OT Lab",
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 13,
+      "logsIn": 0,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "192.168.56.53",
+      "label": "ot-dev-53",
+      "kind": "host",
+      "ip": "192.168.56.53",
+      "tier": 2,
+      "otsa": "otsa-sa01",
+      "zone": "Vùng OT Lab",
+      "parent": "zone:Vùng OT Lab",
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 14,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "192.168.56.54",
+      "label": "ot-dev-54",
+      "kind": "host",
+      "ip": "192.168.56.54",
+      "tier": 2,
+      "otsa": "otsa-sa01",
+      "zone": "Vùng OT Lab",
+      "parent": "zone:Vùng OT Lab",
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 15,
+      "logsIn": 0,
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "192.168.56.55",
+      "label": "ot-dev-55",
+      "kind": "host",
+      "ip": "192.168.56.55",
+      "tier": 2,
+      "otsa": "otsa-sa01",
+      "zone": "Vùng OT Lab",
+      "parent": "zone:Vùng OT Lab",
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 16,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "192.168.56.56",
+      "label": "ot-dev-56",
+      "kind": "host",
+      "ip": "192.168.56.56",
+      "tier": 2,
+      "otsa": "otsa-sa01",
+      "zone": "Vùng OT Lab",
+      "parent": "zone:Vùng OT Lab",
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 10,
+      "logsIn": 0,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "192.168.56.57",
+      "label": "ot-dev-57",
+      "kind": "host",
+      "ip": "192.168.56.57",
+      "tier": 2,
+      "otsa": "otsa-sa01",
+      "zone": "Vùng OT Lab",
+      "parent": "zone:Vùng OT Lab",
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 11,
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "192.168.56.58",
+      "label": "ot-dev-58",
+      "kind": "host",
+      "ip": "192.168.56.58",
+      "tier": 2,
+      "otsa": "otsa-sa01",
+      "zone": "Vùng OT Lab",
+      "parent": "zone:Vùng OT Lab",
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 12,
+      "logsIn": 0,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "192.168.56.59",
+      "label": "ot-dev-59",
+      "kind": "host",
+      "ip": "192.168.56.59",
+      "tier": 2,
+      "otsa": "otsa-sa01",
+      "zone": "Vùng OT Lab",
+      "parent": "zone:Vùng OT Lab",
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 13,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "192.168.56.60",
+      "label": "ot-dev-60",
+      "kind": "host",
+      "ip": "192.168.56.60",
+      "tier": 2,
+      "otsa": "otsa-sa01",
+      "zone": "Vùng OT Lab",
+      "parent": "zone:Vùng OT Lab",
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 14,
+      "logsIn": 0,
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    },
+    {
+      "id": "fe80::1",
+      "label": "fe80::1",
+      "kind": "host",
+      "ip": "fe80::1",
+      "tier": 2,
+      "otsa": null,
+      "zone": null,
+      "parent": null,
+      "expandable": false,
+      "agentId": null,
+      "hasAgent": false,
+      "agentStatus": null,
+      "vulnScanStatus": "no_agent",
+      "os": null,
+      "mac": null,
+      "group": null,
+      "logsOut": 0,
+      "logsIn": 4,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "inactive": false
+    }
+  ],
+  "edges": [
+    {
+      "id": "10.30.20.35|10.20.1.11",
+      "source": "10.30.20.35",
+      "target": "10.20.1.11",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 26,
+      "countBySource": {
+        "pf_sshd": 26
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.20.1.12|10.30.20.35",
+      "source": "10.20.1.12",
+      "target": "10.30.20.35",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 27,
+      "countBySource": {
+        "pf_sshd": 27
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 12,
+      "severity": "high",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|10.20.1.13",
+      "source": "10.30.20.35",
+      "target": "10.20.1.13",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 28,
+      "countBySource": {
+        "pf_sshd": 28
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.20.1.14|10.30.20.35",
+      "source": "10.20.1.14",
+      "target": "10.30.20.35",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 29,
+      "countBySource": {
+        "pf_sshd": 29
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|10.20.1.15",
+      "source": "10.30.20.35",
+      "target": "10.20.1.15",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 30,
+      "countBySource": {
+        "pf_sshd": 30
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.20.1.16|10.30.20.35",
+      "source": "10.20.1.16",
+      "target": "10.30.20.35",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 31,
+      "countBySource": {
+        "pf_sshd": 31
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 12,
+      "severity": "high",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|10.20.1.17",
+      "source": "10.30.20.35",
+      "target": "10.20.1.17",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 32,
+      "countBySource": {
+        "pf_sshd": 32
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.20.1.18|10.30.20.35",
+      "source": "10.20.1.18",
+      "target": "10.30.20.35",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 33,
+      "countBySource": {
+        "pf_sshd": 33
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|10.20.1.19",
+      "source": "10.30.20.35",
+      "target": "10.20.1.19",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 34,
+      "countBySource": {
+        "pf_sshd": 34
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.20.1.20|10.30.20.35",
+      "source": "10.20.1.20",
+      "target": "10.30.20.35",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 35,
+      "countBySource": {
+        "pf_sshd": 35
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 12,
+      "severity": "high",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|172.16.5.101",
+      "source": "10.30.20.35",
+      "target": "172.16.5.101",
+      "services": [
+        "modbus"
+      ],
+      "count": 21,
+      "countBySource": {
+        "pf_sshd": 21
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "172.16.5.102|10.30.20.35",
+      "source": "172.16.5.102",
+      "target": "10.30.20.35",
+      "services": [
+        "modbus"
+      ],
+      "count": 22,
+      "countBySource": {
+        "pf_sshd": 22
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|172.16.5.103",
+      "source": "10.30.20.35",
+      "target": "172.16.5.103",
+      "services": [
+        "modbus"
+      ],
+      "count": 23,
+      "countBySource": {
+        "pf_sshd": 23
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "172.16.5.104|10.30.20.35",
+      "source": "172.16.5.104",
+      "target": "10.30.20.35",
+      "services": [
+        "modbus"
+      ],
+      "count": 24,
+      "countBySource": {
+        "pf_sshd": 24
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|172.16.5.105",
+      "source": "10.30.20.35",
+      "target": "172.16.5.105",
+      "services": [
+        "modbus"
+      ],
+      "count": 25,
+      "countBySource": {
+        "pf_sshd": 25
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 10,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "172.16.5.106|10.30.20.35",
+      "source": "172.16.5.106",
+      "target": "10.30.20.35",
+      "services": [
+        "modbus"
+      ],
+      "count": 26,
+      "countBySource": {
+        "pf_sshd": 26
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|172.16.5.107",
+      "source": "10.30.20.35",
+      "target": "172.16.5.107",
+      "services": [
+        "modbus"
+      ],
+      "count": 27,
+      "countBySource": {
+        "pf_sshd": 27
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "172.16.5.108|10.30.20.35",
+      "source": "172.16.5.108",
+      "target": "10.30.20.35",
+      "services": [
+        "modbus"
+      ],
+      "count": 28,
+      "countBySource": {
+        "pf_sshd": 28
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|172.16.5.109",
+      "source": "10.30.20.35",
+      "target": "172.16.5.109",
+      "services": [
+        "modbus"
+      ],
+      "count": 29,
+      "countBySource": {
+        "pf_sshd": 29
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "172.16.5.110|10.30.20.35",
+      "source": "172.16.5.110",
+      "target": "10.30.20.35",
+      "services": [
+        "modbus"
+      ],
+      "count": 20,
+      "countBySource": {
+        "pf_sshd": 20
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 10,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|192.168.56.51",
+      "source": "10.30.20.35",
+      "target": "192.168.56.51",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 12,
+      "countBySource": {
+        "pf_sshd": 9,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "192.168.56.52|10.30.20.35",
+      "source": "192.168.56.52",
+      "target": "10.30.20.35",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 13,
+      "countBySource": {
+        "pf_sshd": 10,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|192.168.56.53",
+      "source": "10.30.20.35",
+      "target": "192.168.56.53",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 14,
+      "countBySource": {
+        "pf_sshd": 11,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "192.168.56.54|10.30.20.35",
+      "source": "192.168.56.54",
+      "target": "10.30.20.35",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 15,
+      "countBySource": {
+        "pf_sshd": 12,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|192.168.56.55",
+      "source": "10.30.20.35",
+      "target": "192.168.56.55",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 16,
+      "countBySource": {
+        "pf_sshd": 13,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "192.168.56.56|10.30.20.35",
+      "source": "192.168.56.56",
+      "target": "10.30.20.35",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 10,
+      "countBySource": {
+        "pf_sshd": 7,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|192.168.56.57",
+      "source": "10.30.20.35",
+      "target": "192.168.56.57",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 11,
+      "countBySource": {
+        "pf_sshd": 8,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "192.168.56.58|10.30.20.35",
+      "source": "192.168.56.58",
+      "target": "10.30.20.35",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 12,
+      "countBySource": {
+        "pf_sshd": 9,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|192.168.56.59",
+      "source": "10.30.20.35",
+      "target": "192.168.56.59",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 13,
+      "countBySource": {
+        "pf_sshd": 10,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "192.168.56.60|10.30.20.35",
+      "source": "192.168.56.60",
+      "target": "10.30.20.35",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 14,
+      "countBySource": {
+        "pf_sshd": 11,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    },
+    {
+      "id": "10.30.20.35|fe80::1",
+      "source": "10.30.20.35",
+      "target": "fe80::1",
+      "services": [
+        "icmp"
+      ],
+      "count": 4,
+      "countBySource": {
+        "pf_sshd": 1,
+        "suricata": 3
+      },
+      "packets": null,
+      "bytes": null,
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "sources": [
+        "wazuh-archives-4.x-*"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "edgeId": "10.30.20.35|10.20.1.11",
+      "src": "10.30.20.35",
+      "dst": "10.20.1.11",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 26,
+      "countBySource": {
+        "pf_sshd": 26
+      },
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    },
+    {
+      "edgeId": "10.20.1.12|10.30.20.35",
+      "src": "10.20.1.12",
+      "dst": "10.30.20.35",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 27,
+      "countBySource": {
+        "pf_sshd": 27
+      },
+      "maxLevel": 12,
+      "severity": "high",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": null,
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|10.20.1.13",
+      "src": "10.30.20.35",
+      "dst": "10.20.1.13",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 28,
+      "countBySource": {
+        "pf_sshd": 28
+      },
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    },
+    {
+      "edgeId": "10.20.1.14|10.30.20.35",
+      "src": "10.20.1.14",
+      "dst": "10.30.20.35",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 29,
+      "countBySource": {
+        "pf_sshd": 29
+      },
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": null,
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|10.20.1.15",
+      "src": "10.30.20.35",
+      "dst": "10.20.1.15",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 30,
+      "countBySource": {
+        "pf_sshd": 30
+      },
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    },
+    {
+      "edgeId": "10.20.1.16|10.30.20.35",
+      "src": "10.20.1.16",
+      "dst": "10.30.20.35",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 31,
+      "countBySource": {
+        "pf_sshd": 31
+      },
+      "maxLevel": 12,
+      "severity": "high",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": null,
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|10.20.1.17",
+      "src": "10.30.20.35",
+      "dst": "10.20.1.17",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 32,
+      "countBySource": {
+        "pf_sshd": 32
+      },
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    },
+    {
+      "edgeId": "10.20.1.18|10.30.20.35",
+      "src": "10.20.1.18",
+      "dst": "10.30.20.35",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 33,
+      "countBySource": {
+        "pf_sshd": 33
+      },
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": null,
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|10.20.1.19",
+      "src": "10.30.20.35",
+      "dst": "10.20.1.19",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 34,
+      "countBySource": {
+        "pf_sshd": 34
+      },
+      "maxLevel": 5,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    },
+    {
+      "edgeId": "10.20.1.20|10.30.20.35",
+      "src": "10.20.1.20",
+      "dst": "10.30.20.35",
+      "services": [
+        "ssh",
+        "web"
+      ],
+      "count": 35,
+      "countBySource": {
+        "pf_sshd": 35
+      },
+      "maxLevel": 12,
+      "severity": "high",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": null,
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|172.16.5.101",
+      "src": "10.30.20.35",
+      "dst": "172.16.5.101",
+      "services": [
+        "modbus"
+      ],
+      "count": 21,
+      "countBySource": {
+        "pf_sshd": 21
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    },
+    {
+      "edgeId": "172.16.5.102|10.30.20.35",
+      "src": "172.16.5.102",
+      "dst": "10.30.20.35",
+      "services": [
+        "modbus"
+      ],
+      "count": 22,
+      "countBySource": {
+        "pf_sshd": 22
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": null,
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|172.16.5.103",
+      "src": "10.30.20.35",
+      "dst": "172.16.5.103",
+      "services": [
+        "modbus"
+      ],
+      "count": 23,
+      "countBySource": {
+        "pf_sshd": 23
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    },
+    {
+      "edgeId": "172.16.5.104|10.30.20.35",
+      "src": "172.16.5.104",
+      "dst": "10.30.20.35",
+      "services": [
+        "modbus"
+      ],
+      "count": 24,
+      "countBySource": {
+        "pf_sshd": 24
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": null,
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|172.16.5.105",
+      "src": "10.30.20.35",
+      "dst": "172.16.5.105",
+      "services": [
+        "modbus"
+      ],
+      "count": 25,
+      "countBySource": {
+        "pf_sshd": 25
+      },
+      "maxLevel": 10,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    },
+    {
+      "edgeId": "172.16.5.106|10.30.20.35",
+      "src": "172.16.5.106",
+      "dst": "10.30.20.35",
+      "services": [
+        "modbus"
+      ],
+      "count": 26,
+      "countBySource": {
+        "pf_sshd": 26
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": null,
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|172.16.5.107",
+      "src": "10.30.20.35",
+      "dst": "172.16.5.107",
+      "services": [
+        "modbus"
+      ],
+      "count": 27,
+      "countBySource": {
+        "pf_sshd": 27
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    },
+    {
+      "edgeId": "172.16.5.108|10.30.20.35",
+      "src": "172.16.5.108",
+      "dst": "10.30.20.35",
+      "services": [
+        "modbus"
+      ],
+      "count": 28,
+      "countBySource": {
+        "pf_sshd": 28
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": null,
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|172.16.5.109",
+      "src": "10.30.20.35",
+      "dst": "172.16.5.109",
+      "services": [
+        "modbus"
+      ],
+      "count": 29,
+      "countBySource": {
+        "pf_sshd": 29
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    },
+    {
+      "edgeId": "172.16.5.110|10.30.20.35",
+      "src": "172.16.5.110",
+      "dst": "10.30.20.35",
+      "services": [
+        "modbus"
+      ],
+      "count": 20,
+      "countBySource": {
+        "pf_sshd": 20
+      },
+      "maxLevel": 10,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": null,
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|192.168.56.51",
+      "src": "10.30.20.35",
+      "dst": "192.168.56.51",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 12,
+      "countBySource": {
+        "pf_sshd": 9,
+        "suricata": 3
+      },
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "192.168.56.52|10.30.20.35",
+      "src": "192.168.56.52",
+      "dst": "10.30.20.35",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 13,
+      "countBySource": {
+        "pf_sshd": 10,
+        "suricata": 3
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|192.168.56.53",
+      "src": "10.30.20.35",
+      "dst": "192.168.56.53",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 14,
+      "countBySource": {
+        "pf_sshd": 11,
+        "suricata": 3
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "192.168.56.54|10.30.20.35",
+      "src": "192.168.56.54",
+      "dst": "10.30.20.35",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 15,
+      "countBySource": {
+        "pf_sshd": 12,
+        "suricata": 3
+      },
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|192.168.56.55",
+      "src": "10.30.20.35",
+      "dst": "192.168.56.55",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 16,
+      "countBySource": {
+        "pf_sshd": 13,
+        "suricata": 3
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "192.168.56.56|10.30.20.35",
+      "src": "192.168.56.56",
+      "dst": "10.30.20.35",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 10,
+      "countBySource": {
+        "pf_sshd": 7,
+        "suricata": 3
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|192.168.56.57",
+      "src": "10.30.20.35",
+      "dst": "192.168.56.57",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 11,
+      "countBySource": {
+        "pf_sshd": 8,
+        "suricata": 3
+      },
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "192.168.56.58|10.30.20.35",
+      "src": "192.168.56.58",
+      "dst": "10.30.20.35",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 12,
+      "countBySource": {
+        "pf_sshd": 9,
+        "suricata": 3
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|192.168.56.59",
+      "src": "10.30.20.35",
+      "dst": "192.168.56.59",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 13,
+      "countBySource": {
+        "pf_sshd": 10,
+        "suricata": 3
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "192.168.56.60|10.30.20.35",
+      "src": "192.168.56.60",
+      "dst": "10.30.20.35",
+      "services": [
+        "s7",
+        "icmp"
+      ],
+      "count": 14,
+      "countBySource": {
+        "pf_sshd": 11,
+        "suricata": 3
+      },
+      "maxLevel": 7,
+      "severity": "medium",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": "otsa-sa01"
+    },
+    {
+      "edgeId": "10.30.20.35|fe80::1",
+      "src": "10.30.20.35",
+      "dst": "fe80::1",
+      "services": [
+        "icmp"
+      ],
+      "count": 4,
+      "countBySource": {
+        "pf_sshd": 1,
+        "suricata": 3
+      },
+      "maxLevel": 0,
+      "severity": "low",
+      "lastSeen": "2026-11-26T16:20:00+07:00",
+      "otsaSrc": "otsa-sa01",
+      "otsaDst": null
+    }
+  ]
+}
